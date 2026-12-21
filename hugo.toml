@@ -34,6 +34,10 @@ disableKinds = ["taxonomy", "term"]
     name = "Foto"
     pageRef = "/foto"
     weight = 50
+  [[menus.main]]
+    name = "Contatti"
+    pageRef = "/contatti"
+    weight = 60
 
 [markup.goldmark.renderer]
   # Allow raw HTML inside Markdown.
