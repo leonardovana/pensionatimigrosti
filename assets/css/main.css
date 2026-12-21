@@ -241,10 +241,10 @@ main { flex: 1 0 auto; width: 100%; max-width: var(--max); margin: 0 auto; paddi
 .prose figure { margin: 1.5rem 0; }
 
 /* Instagram contact */
-.prose .instagram-contact {
+.prose .instagram-contact, .prose .facebook-contact {
   display: inline-flex;
   align-items: center;
   gap: .6rem;
   font-weight: 600;
 }
-.instagram-contact svg { width: 2.5rem; height: 2.5rem; flex: none; }
+.instagram-contact svg, .facebook-contact svg { width: 2.5rem; height: 2.5rem; flex: none; }
