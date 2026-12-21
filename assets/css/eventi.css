@@ -60,5 +60,6 @@
   padding: .35rem .65rem;
 }
 
-.event-form-panel { width: min(100%, 40rem); margin: 1rem 0 1rem auto; }
+.event-form-panel { width: min(100%, 52rem); max-width: 52rem; margin: 1rem 0; }
+.event-form-panel form { width: min(100%, 40rem); margin-left: auto; }
 .event-form-panel summary { display: table; margin-left: auto; }
