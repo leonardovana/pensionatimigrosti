@@ -46,3 +46,11 @@
   .calendar td { padding: .15rem; height: 3rem; }
   .calendar td a { font-size: .75rem; }
 }
+
+.event-form-panel { max-width: 40rem; margin: 1rem 0; }
+.event-form-panel summary { display: inline-block; cursor: pointer; }
+.event-form-panel form { display: grid; gap: .75rem; margin: 1rem 0; padding: 1.25rem; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.event-form-panel label { font-weight: 650; }
+.event-form-panel input, .event-form-panel textarea { width: 100%; padding: .65rem; border: 1px solid var(--line); border-radius: 6px; font: inherit; color: var(--fg); background: #fff; }
+.event-form-panel button { border: 0; cursor: pointer; font: inherit; font-weight: 700; justify-self: start; }
+.event-form-panel button:disabled { opacity: .6; cursor: not-allowed; }
