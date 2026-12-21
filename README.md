@@ -83,6 +83,28 @@ Ogni album fotografico ha una cartella dentro `content/foto/`.
 
 Prima di caricare le fotografie, ridimensionale se sono molto grandi. Verifica di avere il diritto di pubblicarle e, quando necessario, il consenso delle persone ritratte.
 
+## Aggiungere un evento al calendario
+
+1. Crea una cartella in `content/eventi/`, per esempio `content/eventi/incontro-primavera/`.
+2. Crea al suo interno un file `index.md` con questo modello:
+
+   ```yaml
+   ---
+   title: "Incontro di primavera"
+   date: 2026-12-21
+   data_evento: "2027-04-15"
+   luogo: "Lugano"
+   orario: "14.00"
+   draft: false
+   ---
+   ```
+
+3. Sotto i trattini aggiungi la descrizione dell’evento. Titolo e date nell’esempio sono illustrativi.
+4. Per pubblicarlo imposta `draft: false`. La voce `data_evento` indica il giorno dell’evento nel formato `AAAA-MM-GG`. La voce `date` indica la data di pubblicazione della pagina. Impostala alla data odierna per rendere la pagina subito disponibile.
+5. Dopo la pubblicazione, l’evento compare nel calendario e nell’elenco. Se ci sono più eventi nello stesso giorno, vengono mostrati tutti.
+
+Per modificare o rimuovere un evento, modifica o elimina il relativo file `index.md`. Puoi anche impostare `draft: true` per nasconderlo.
+
 ## Pubblicazione
 
 Il sito viene pubblicato tramite GitHub Pages. **Prima di fare un commit e un push che pubblicano modifiche al sito, l'AI deve sempre spiegare le modifiche proposte e chiedere una conferma esplicita all'utente.** Senza conferma, le modifiche non devono essere pubblicate.
