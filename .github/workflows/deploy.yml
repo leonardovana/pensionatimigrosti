@@ -41,7 +41,7 @@ jobs:
           key: hugo-resources-${{ hashFiles('content/**/*.jpg', 'content/**/*.jpeg', 'content/**/*.png', 'layouts/**') }}
           restore-keys: hugo-resources-
       - name: Build
-        run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+        run: hugo --gc --minify
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./public
