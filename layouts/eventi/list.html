@@ -1,0 +1,35 @@
+{{ define "main" }}
+{{ with resources.Get "css/eventi.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+{{ end }}
+<section class="prose">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</section>
+<section class="calendar" id="calendario" hidden aria-label="Calendario mensile">
+  <div class="calendar-controls">
+    <button type="button" id="mese-prima" aria-label="Mese precedente">‹</button>
+    <h2 id="mese-titolo" aria-live="polite"></h2>
+    <button type="button" id="mese-dopo" aria-label="Mese successivo">›</button>
+  </div>
+  <div id="calendar-grid"></div>
+</section>
+<section>
+  <h2>Elenco degli eventi</h2>
+  <ul class="post-list" id="elenco-eventi">
+    {{ range .RegularPages.ByParam "data_evento" }}
+      {{ $event := . }}
+      {{ with .Params.data_evento }}
+      <li data-event-date="{{ . }}">
+        <time datetime="{{ . }}">{{ (time.AsTime .).Format "02.01.2006" }}</time>
+        <a href="{{ $event.RelPermalink }}">{{ $event.Title }}</a>
+      </li>
+      {{ end }}
+    {{ end }}
+  </ul>
+  {{ if eq (len .RegularPages) 0 }}<p>Non ci sono ancora eventi pubblicati.</p>{{ end }}
+</section>
+{{ with resources.Get "js/eventi.js" | minify | fingerprint }}
+<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+{{ end }}
+{{ end }}

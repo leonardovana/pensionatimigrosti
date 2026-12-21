@@ -1,0 +1,12 @@
+{{ define "main" }}
+<article class="prose">
+  <p><a href="{{ (site.GetPage "/eventi").RelPermalink }}">← Tutti gli eventi</a></p>
+  <h1>{{ .Title }}</h1>
+  {{ with .Params.data_evento }}
+  <p class="meta"><time datetime="{{ . }}">📅 {{ (time.AsTime .).Format "02.01.2006" }}</time></p>
+  {{ end }}
+  {{ with .Params.luogo }}<p class="meta">Luogo · {{ . }}</p>{{ end }}
+  {{ with .Params.orario }}<p class="meta">Orario · {{ . }}</p>{{ end }}
+  {{ .Content }}
+</article>
+{{ end }}
