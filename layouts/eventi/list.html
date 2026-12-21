@@ -11,7 +11,7 @@
 {{ $createURL := printf "https://github.com/leonardovana/pensionatimigrosti/new/main?filename=content%%2Feventi%%2Fnuovo-evento%%2Findex.md&value=%s" ($model | urlquery) }}
 <p><a class="button" href="{{ $createURL }}">Aggiungi evento</a></p>
 <p class="meta">Si apre GitHub. Scegli un nome unico per la cartella, modifica titolo e data dell’evento e imposta <code>draft: false</code> per pubblicare.</p>
-<section class="calendar" id="calendario" hidden hidden aria-label="Calendario mensile">
+<section class="calendar" id="calendario" hidden aria-label="Calendario mensile">
   <div class="calendar-controls">
     <button type="button" id="mese-prima" aria-label="Mese precedente">‹</button>
     <h2 id="mese-titolo" aria-live="polite"></h2>
