@@ -37,6 +37,16 @@ Casella Postale 39
   </a>
 </p>
 
+<p>
+  <a class="facebook-contact" href="https://www.facebook.com/pensionati_migros/" aria-label="Facebook di Pensionati Migros">
+    <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+      <rect width="48" height="48" rx="12" fill="#1877f2"/>
+      <path d="M29 44V27h6l1-8h-7v-4c0-2 1-4 4-4h3V5c-2 0-5-1-8-1-7 0-11 4-11 12v3h-5v8h5v17z" fill="white"/>
+    </svg>
+    <span>pensionati_migros</span>
+  </a>
+</p>
+
 ## Leo Vananti
 
 E-mail · [leo@vananti.ch](mailto:leo@vananti.ch)  
