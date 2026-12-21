@@ -19,10 +19,6 @@ disableKinds = ["taxonomy", "term"]
     pageRef = "/associazione"
     weight = 20
   [[menus.main]]
-    name = "Scopo"
-    pageRef = "/scopo"
-    weight = 30
-  [[menus.main]]
     name = "Notizie"
     pageRef = "/notizie"
     weight = 40
