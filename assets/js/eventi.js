@@ -81,7 +81,7 @@
     if (!title || !eventDate) return;
     const today = new Date();
     const publicationDate = [today.getFullYear(), String(today.getMonth() + 1).padStart(2, "0"), String(today.getDate()).padStart(2, "0")].join("-");
-    const slug = title.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "evento";
+    const slug = title.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "evento";
     const content = "---\ntitle: " + JSON.stringify(title) + "\ndate: " + publicationDate + "\ndata_evento: " + JSON.stringify(eventDate) + "\ndraft: false\n---\n\n" + description + "\n";
     const url = new URL("https://github.com/leonardovana/pensionatimigrosti/new/main");
     url.searchParams.set("filename", "content/eventi/" + eventDate + "-" + slug + "/index.md");
