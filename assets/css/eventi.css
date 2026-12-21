@@ -59,3 +59,6 @@
   font-size: .575rem;
   padding: .35rem .65rem;
 }
+
+.event-form-panel { width: min(100%, 40rem); margin: 1rem 0 1rem auto; }
+.event-form-panel summary { display: table; margin-left: auto; }
