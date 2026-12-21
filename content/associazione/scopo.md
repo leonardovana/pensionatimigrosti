@@ -1,5 +1,6 @@
 ---
 title: "Scopo"
+weight: 5
 aliases:
   - /scopo/
 ---
