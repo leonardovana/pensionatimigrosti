@@ -1,0 +1,18 @@
+---
+title: "Contatti"
+description: "Recapiti dell’Associazione Pensionati Migros Ticino."
+---
+
+## Associazione Pensionati Migros Ticino
+
+Per informazioni sull’Associazione e sulle sue attività potete contattarci via e-mail o per posta.
+
+### E-mail
+
+[pensionati@migrosticino.ch](mailto:pensionati@migrosticino.ch)
+
+### Indirizzo postale
+
+APMT – Associazione Pensionati Migros Ticino  
+Casella Postale 39  
+6592 S. Antonino
