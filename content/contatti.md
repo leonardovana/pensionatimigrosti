@@ -17,6 +17,10 @@ APMT – Associazione Pensionati Migros Ticino
 Casella Postale 39  
 6592 S. Antonino
 
+### Instagram
+
+Pensionati Migros
+
 ## Leo Vananti
 
 E-mail · [leo@vananti.ch](mailto:leo@vananti.ch)  
