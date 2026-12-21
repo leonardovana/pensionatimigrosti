@@ -6,11 +6,20 @@
   <h1>{{ .Title }}</h1>
   {{ .Content }}
 </section>
-{{ $today := now.Format "2006-01-02" }}
-{{ $model := printf "---\ntitle: \"Nuovo evento\"\ndate: %s\ndata_evento: \"%s\"\ndraft: true\n---\n\nDescrizione dell’evento.\n" $today $today }}
-{{ $createURL := printf "https://github.com/leonardovana/pensionatimigrosti/new/main?filename=content%%2Feventi%%2Fnuovo-evento%%2Findex.md&value=%s" ($model | urlquery) }}
-<p><a class="button" href="{{ $createURL }}">Aggiungi evento</a></p>
-<p class="meta">Si apre GitHub. Scegli un nome unico per la cartella, modifica titolo e data dell’evento e imposta <code>draft: false</code> per pubblicare.</p>
+<details class="event-form-panel">
+  <summary class="button">Aggiungi evento</summary>
+  <form id="nuovo-evento-form">
+    <label for="evento-titolo">Titolo</label>
+    <input id="evento-titolo" name="titolo" type="text" required>
+    <label for="evento-data">Data dell’evento</label>
+    <input id="evento-data" name="data_evento" type="date" required>
+    <label for="evento-descrizione">Descrizione</label>
+    <textarea id="evento-descrizione" name="descrizione" rows="4"></textarea>
+    <p class="meta">Il pulsante apre GitHub con i dati compilati. Per pubblicare, accedi con un account abilitato al sito e conferma con “Commit changes”.</p>
+    <button class="button" type="submit" disabled>Pubblica evento</button>
+    <noscript>Per aggiungere un evento senza JavaScript, <a href="https://github.com/leonardovana/pensionatimigrosti/new/main">apri GitHub</a>.</noscript>
+  </form>
+</details>
 <section class="calendar" id="calendario" hidden aria-label="Calendario mensile">
   <div class="calendar-controls">
     <button type="button" id="mese-prima" aria-label="Mese precedente">‹</button>
