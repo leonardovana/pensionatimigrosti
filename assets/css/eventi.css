@@ -54,3 +54,8 @@
 .event-form-panel input, .event-form-panel textarea { width: 100%; padding: .65rem; border: 1px solid var(--line); border-radius: 6px; font: inherit; color: var(--fg); background: #fff; }
 .event-form-panel button { border: 0; cursor: pointer; font: inherit; font-weight: 700; justify-self: start; }
 .event-form-panel button:disabled { opacity: .6; cursor: not-allowed; }
+
+.event-form-panel summary.button {
+  font-size: .575rem;
+  padding: .35rem .65rem;
+}
