@@ -6,6 +6,14 @@
   <h1>{{ .Title }}</h1>
   {{ .Content }}
 </section>
+<section class="calendar" id="calendario" hidden aria-label="Calendario mensile">
+  <div class="calendar-controls">
+    <button type="button" id="mese-prima" aria-label="Mese precedente">‹</button>
+    <h2 id="mese-titolo" aria-live="polite"></h2>
+    <button type="button" id="mese-dopo" aria-label="Mese successivo">›</button>
+  </div>
+  <div id="calendar-grid"></div>
+</section>
 <details class="event-form-panel">
   <summary class="button">Aggiungi evento</summary>
   <form id="nuovo-evento-form">
@@ -20,14 +28,6 @@
     <noscript>Per aggiungere un evento senza JavaScript, <a href="https://github.com/leonardovana/pensionatimigrosti/new/main">apri GitHub</a>.</noscript>
   </form>
 </details>
-<section class="calendar" id="calendario" hidden aria-label="Calendario mensile">
-  <div class="calendar-controls">
-    <button type="button" id="mese-prima" aria-label="Mese precedente">‹</button>
-    <h2 id="mese-titolo" aria-live="polite"></h2>
-    <button type="button" id="mese-dopo" aria-label="Mese successivo">›</button>
-  </div>
-  <div id="calendar-grid"></div>
-</section>
 <section>
   <h2>Elenco degli eventi</h2>
   <ul class="post-list" id="elenco-eventi">
